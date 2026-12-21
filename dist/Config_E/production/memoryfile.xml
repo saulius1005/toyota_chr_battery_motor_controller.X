@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?> 
+<project>                                  
+  <executable name="dist/Config_E/production/toyota_chr_battery_motor_controller.X.production.elf">                 
+    <memory name="program">              
+      <units>bytes</units>                 
+      <length>1024</length>                 
+      <used>356</used>                     
+      <free>668</free>                     
+    </memory>                              
+    <memory name="data">                 
+      <units>bytes</units>                 
+      <length>32</length>                 
+      <used>6</used>                     
+      <free>26</free>                     
+    </memory>                              
+  </executable>                            
+</project>                                 

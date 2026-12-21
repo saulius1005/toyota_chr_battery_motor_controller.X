@@ -11,16 +11,23 @@
 #ifdef	__cplusplus
 extern "C" {
 #endif
-    
-typedef struct {
-    uint16_t High;
-    uint16_t Low;
-}digital_pwm_t;
 
-extern digital_pwm_t DPWM;
+typedef struct {
+    uint8_t adc_ch; //ADC MUX channel for Potentiometer
+    void (*calculate)(uint16_t); //pwm calculation function callback
+}motor_t;
+
+typedef struct {
+    motor_t TBBBF; //Toyota brushless battery blower fan
+    motor_t VJ293; //Volkswagen J293: Radiator fan control unit
+}motors_t;
+
+extern motors_t MOTORS;
 
 void ADC_Init();
-void ADC_Read();
+void ADC_Read(motor_t *motor);
+void TMcalc(uint16_t adc_result);
+void VWMcalc(uint16_t adc_result);
 
 
 #ifdef	__cplusplus

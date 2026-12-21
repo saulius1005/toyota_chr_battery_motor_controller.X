@@ -10,16 +10,12 @@
 int main() {
     CLOCK_clock_init(); //cpu
     GPIO_init();
-    ADC_Init(); //for potentiometer
-    while(1){ //digital pwm
-        PORTB |= (1<<DDB1);
-        for(uint16_t i = 0; i< DPWM.High; i++){
-            _delay_us(1);
-        }
-        PORTB &=~ (1<<DDB1);
-        for(uint16_t i = 0; i< DPWM.Low; i++){
-            _delay_us(1);
-        }
-        ADC_Read();       
+    ADC_Init(); //for potentiometers
+    PWM_Init(); // for toyota motor
+    while(1){ 
+        
+        ADC_Read(&MOTORS.VJ293); //reads pot and run dummy PWM (software) for VW motor at 570Hz (not tested)
+        ADC_Read(&MOTORS.TBBBF); //reads pot and run tc0 10bit phase corect PWM (hardware) at 511Hz (tested)
+         
     }
 }

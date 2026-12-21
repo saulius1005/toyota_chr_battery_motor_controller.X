@@ -25,6 +25,9 @@ Discarded input sections
  .text          0x0000000000000000        0x0 build/default/production/adc.o
  .data          0x0000000000000000        0x0 build/default/production/adc.o
  .bss           0x0000000000000000        0x0 build/default/production/adc.o
+ .text          0x0000000000000000        0x0 build/default/production/tc0.o
+ .data          0x0000000000000000        0x0 build/default/production/tc0.o
+ .bss           0x0000000000000000        0x0 build/default/production/tc0.o
  .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrtiny\libgcc.a(_copy_data.o)
  .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrtiny\libgcc.a(_copy_data.o)
  .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrtiny\libgcc.a(_copy_data.o)
@@ -90,6 +93,7 @@ LOAD build/default/production/GPIO.o
 LOAD build/default/production/main.o
 LOAD build/default/production/CLK.o
 LOAD build/default/production/adc.o
+LOAD build/default/production/tc0.o
 START GROUP
 LOAD c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libm.a
 END GROUP
@@ -344,6 +348,7 @@ END GROUP
  .comment       0x000000000000002f       0x30 build/default/production/main.o
  .comment       0x000000000000002f       0x30 build/default/production/CLK.o
  .comment       0x000000000000002f       0x30 build/default/production/adc.o
+ .comment       0x000000000000002f       0x30 build/default/production/tc0.o
  .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libc.a(exit.o)
  .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libc.a(_Exit.o)
 
@@ -378,7 +383,7 @@ END GROUP
 .debug_sfnames
  *(.debug_sfnames)
 
-.debug_aranges  0x0000000000000000       0x88
+.debug_aranges  0x0000000000000000       0xc8
  *(.debug_aranges)
  .debug_aranges
                 0x0000000000000000       0x20 build/default/production/GPIO.o
@@ -387,54 +392,60 @@ END GROUP
  .debug_aranges
                 0x0000000000000040       0x20 build/default/production/CLK.o
  .debug_aranges
-                0x0000000000000060       0x28 build/default/production/adc.o
+                0x0000000000000060       0x40 build/default/production/adc.o
+ .debug_aranges
+                0x00000000000000a0       0x28 build/default/production/tc0.o
 
 .debug_pubnames
  *(.debug_pubnames)
 
-.debug_info     0x0000000000000000     0x1128
+.debug_info     0x0000000000000000     0x16c7
  *(.debug_info .gnu.linkonce.wi.*)
  .debug_info    0x0000000000000000      0x401 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8/avr/lib/avrtiny/crtattiny102.o
  .debug_info    0x0000000000000401      0x2b5 build/default/production/GPIO.o
- .debug_info    0x00000000000006b6      0x47b build/default/production/main.o
- .debug_info    0x0000000000000b31      0x2bb build/default/production/CLK.o
- .debug_info    0x0000000000000dec      0x33c build/default/production/adc.o
+ .debug_info    0x00000000000006b6      0x468 build/default/production/main.o
+ .debug_info    0x0000000000000b1e      0x2bb build/default/production/CLK.o
+ .debug_info    0x0000000000000dd9      0x5fb build/default/production/adc.o
+ .debug_info    0x00000000000013d4      0x2f3 build/default/production/tc0.o
 
-.debug_abbrev   0x0000000000000000      0x609
+.debug_abbrev   0x0000000000000000      0x736
  *(.debug_abbrev)
  .debug_abbrev  0x0000000000000000      0x3c7 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8/avr/lib/avrtiny/crtattiny102.o
  .debug_abbrev  0x00000000000003c7       0x44 build/default/production/GPIO.o
- .debug_abbrev  0x000000000000040b      0x122 build/default/production/main.o
- .debug_abbrev  0x000000000000052d       0x44 build/default/production/CLK.o
- .debug_abbrev  0x0000000000000571       0x98 build/default/production/adc.o
+ .debug_abbrev  0x000000000000040b       0xc6 build/default/production/main.o
+ .debug_abbrev  0x00000000000004d1       0x44 build/default/production/CLK.o
+ .debug_abbrev  0x0000000000000515      0x1b6 build/default/production/adc.o
+ .debug_abbrev  0x00000000000006cb       0x6b build/default/production/tc0.o
 
-.debug_line     0x0000000000000000      0x434
+.debug_line     0x0000000000000000      0x53b
  *(.debug_line .debug_line.* .debug_line_end)
  .debug_line    0x0000000000000000       0xf8 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8/avr/lib/avrtiny/crtattiny102.o
  .debug_line    0x00000000000000f8       0x8c build/default/production/GPIO.o
- .debug_line    0x0000000000000184      0x13b build/default/production/main.o
- .debug_line    0x00000000000002bf       0x85 build/default/production/CLK.o
- .debug_line    0x0000000000000344       0xf0 build/default/production/adc.o
+ .debug_line    0x0000000000000184       0xc7 build/default/production/main.o
+ .debug_line    0x000000000000024b       0x85 build/default/production/CLK.o
+ .debug_line    0x00000000000002d0      0x1cc build/default/production/adc.o
+ .debug_line    0x000000000000049c       0x9f build/default/production/tc0.o
 
-.debug_frame    0x0000000000000000       0xa0
+.debug_frame    0x0000000000000000      0x104
  *(.debug_frame)
  .debug_frame   0x0000000000000000       0x24 build/default/production/GPIO.o
  .debug_frame   0x0000000000000024       0x24 build/default/production/main.o
  .debug_frame   0x0000000000000048       0x24 build/default/production/CLK.o
- .debug_frame   0x000000000000006c       0x34 build/default/production/adc.o
+ .debug_frame   0x000000000000006c       0x64 build/default/production/adc.o
+ .debug_frame   0x00000000000000d0       0x34 build/default/production/tc0.o
 
-.debug_str      0x0000000000000000      0x193
+.debug_str      0x0000000000000000      0x1b3
  *(.debug_str)
  .debug_str     0x0000000000000000      0x166 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8/avr/lib/avrtiny/crtattiny102.o
  .debug_str     0x0000000000000166        0x0 build/default/production/GPIO.o
- .debug_str     0x0000000000000166       0x2d build/default/production/main.o
- .debug_str     0x0000000000000193        0x0 build/default/production/CLK.o
- .debug_str     0x0000000000000193        0x0 build/default/production/adc.o
+ .debug_str     0x0000000000000166       0x36 build/default/production/main.o
+ .debug_str     0x000000000000019c        0x0 build/default/production/CLK.o
+ .debug_str     0x000000000000019c       0x17 build/default/production/adc.o
+ .debug_str     0x00000000000001b3        0x0 build/default/production/tc0.o
 
-.debug_loc      0x0000000000000000      0x124
+.debug_loc      0x0000000000000000      0x19e
  *(.debug_loc)
- .debug_loc     0x0000000000000000       0xd0 build/default/production/main.o
- .debug_loc     0x00000000000000d0       0x54 build/default/production/adc.o
+ .debug_loc     0x0000000000000000      0x19e build/default/production/adc.o
 
 .debug_macinfo
  *(.debug_macinfo)
@@ -454,12 +465,13 @@ END GROUP
 .debug_pubtypes
  *(.debug_pubtypes)
 
-.debug_ranges   0x0000000000000000       0x48
+.debug_ranges   0x0000000000000000       0x78
  *(.debug_ranges)
  .debug_ranges  0x0000000000000000       0x10 build/default/production/GPIO.o
  .debug_ranges  0x0000000000000010       0x10 build/default/production/main.o
  .debug_ranges  0x0000000000000020       0x10 build/default/production/CLK.o
- .debug_ranges  0x0000000000000030       0x18 build/default/production/adc.o
+ .debug_ranges  0x0000000000000030       0x30 build/default/production/adc.o
+ .debug_ranges  0x0000000000000060       0x18 build/default/production/tc0.o
 
 .debug_macro
  *(.debug_macro)
@@ -472,77 +484,106 @@ LOAD data_init
  .note.gnu.avr.deviceinfo
                 0x0000000000000000       0x3c C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8/avr/lib/avrtiny/crtattiny102.o
 
-.text.main      0x0000000000000074       0x52
- .text.main     0x0000000000000074       0x52 build/default/production/main.o
-                0x0000000000000074                main
+.text.VWrun_dummyPWM
+                0x0000000000000074       0x4a
+ .text.VWrun_dummyPWM
+                0x0000000000000074       0x4a build/default/production/adc.o
+                0x0000000000000074                VWrun_dummyPWM
 
-.text.ADC_Read  0x00000000000000c6       0x50
+.text.VWMcalc   0x00000000000000be       0x3a
+ .text.VWMcalc  0x00000000000000be       0x3a build/default/production/adc.o
+                0x00000000000000be                VWMcalc
+
+.text.ADC_Read  0x00000000000000f8       0x36
  .text.ADC_Read
-                0x00000000000000c6       0x50 build/default/production/adc.o
-                0x00000000000000c6                ADC_Read
+                0x00000000000000f8       0x36 build/default/production/adc.o
+                0x00000000000000f8                ADC_Read
 
-.text.exit      0x0000000000000116       0x14
- .text.exit     0x0000000000000116       0x14 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libc.a(exit.o)
-                0x0000000000000116                exit
+.text.TMcalc    0x000000000000012e       0x1c
+ .text.TMcalc   0x000000000000012e       0x1c build/default/production/adc.o
+                0x000000000000012e                TMcalc
 
-.text.ADC_Init  0x000000000000012a        0xa
- .text.ADC_Init
-                0x000000000000012a        0xa build/default/production/adc.o
-                0x000000000000012a                ADC_Init
+.text.exit      0x000000000000014a       0x14
+ .text.exit     0x000000000000014a       0x14 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libc.a(exit.o)
+                0x000000000000014a                exit
+
+.text.main      0x000000000000015e       0x10
+ .text.main     0x000000000000015e       0x10 build/default/production/main.o
+                0x000000000000015e                main
+
+.text.PWM_Init  0x000000000000016e        0xe
+ .text.PWM_Init
+                0x000000000000016e        0xe build/default/production/tc0.o
+                0x000000000000016e                PWM_Init
 
 .text.GPIO_init
-                0x0000000000000134        0x8
+                0x000000000000017c        0xc
  .text.GPIO_init
-                0x0000000000000134        0x8 build/default/production/GPIO.o
-                0x0000000000000134                GPIO_init
+                0x000000000000017c        0xc build/default/production/GPIO.o
+                0x000000000000017c                GPIO_init
 
 .text.CLOCK_clock_init
-                0x000000000000013c        0x8
+                0x0000000000000188        0x8
  .text.CLOCK_clock_init
-                0x000000000000013c        0x8 build/default/production/CLK.o
-                0x000000000000013c                CLOCK_clock_init
+                0x0000000000000188        0x8 build/default/production/CLK.o
+                0x0000000000000188                CLOCK_clock_init
 
-.text           0x0000000000000144        0x2
- .text          0x0000000000000144        0x2 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8/avr/lib/avrtiny/crtattiny102.o
-                0x0000000000000144                __vector_1
-                0x0000000000000144                __vector_12
-                0x0000000000000144                __bad_interrupt
-                0x0000000000000144                __vector_6
-                0x0000000000000144                __vector_3
-                0x0000000000000144                __vector_11
-                0x0000000000000144                __vector_13
-                0x0000000000000144                __vector_7
-                0x0000000000000144                __vector_5
-                0x0000000000000144                __vector_4
-                0x0000000000000144                __vector_9
-                0x0000000000000144                __vector_2
-                0x0000000000000144                __vector_15
-                0x0000000000000144                __vector_8
-                0x0000000000000144                __vector_14
-                0x0000000000000144                __vector_10
+.text.ADC_Init  0x0000000000000190        0x6
+ .text.ADC_Init
+                0x0000000000000190        0x6 build/default/production/adc.o
+                0x0000000000000190                ADC_Init
+
+.text.PWM_SetDuty
+                0x0000000000000196        0x6
+ .text.PWM_SetDuty
+                0x0000000000000196        0x6 build/default/production/tc0.o
+                0x0000000000000196                PWM_SetDuty
+
+.text           0x000000000000019c        0x2
+ .text          0x000000000000019c        0x2 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8/avr/lib/avrtiny/crtattiny102.o
+                0x000000000000019c                __vector_1
+                0x000000000000019c                __vector_12
+                0x000000000000019c                __bad_interrupt
+                0x000000000000019c                __vector_6
+                0x000000000000019c                __vector_3
+                0x000000000000019c                __vector_11
+                0x000000000000019c                __vector_13
+                0x000000000000019c                __vector_7
+                0x000000000000019c                __vector_5
+                0x000000000000019c                __vector_4
+                0x000000000000019c                __vector_9
+                0x000000000000019c                __vector_2
+                0x000000000000019c                __vector_15
+                0x000000000000019c                __vector_8
+                0x000000000000019c                __vector_14
+                0x000000000000019c                __vector_10
 
 .text.__dummy_fini
-                0x0000000000000146        0x2
+                0x000000000000019e        0x2
  .text.__dummy_fini
-                0x0000000000000146        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libc.a(exit.o)
-                0x0000000000000146                _fini
+                0x000000000000019e        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libc.a(exit.o)
+                0x000000000000019e                _fini
 
 .text.__dummy_funcs_on_exit
-                0x0000000000000148        0x2
+                0x00000000000001a0        0x2
  .text.__dummy_funcs_on_exit
-                0x0000000000000148        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libc.a(exit.o)
-                0x0000000000000148                __funcs_on_exit
+                0x00000000000001a0        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libc.a(exit.o)
+                0x00000000000001a0                __funcs_on_exit
 
 .text.__dummy_simulator_exit
-                0x000000000000014a        0x2
+                0x00000000000001a2        0x2
  .text.__dummy_simulator_exit
-                0x000000000000014a        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libc.a(exit.o)
-                0x000000000000014a                __simulator_exit
+                0x00000000000001a2        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libc.a(exit.o)
+                0x00000000000001a2                __simulator_exit
 
-.text._Exit     0x000000000000014c        0x2
- .text._Exit    0x000000000000014c        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libc.a(_Exit.o)
-                0x000000000000014c                _Exit
+.text._Exit     0x00000000000001a4        0x2
+ .text._Exit    0x00000000000001a4        0x2 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libc.a(_Exit.o)
+                0x00000000000001a4                _Exit
 
-.data.DPWM      0x0000000000800040        0x4 load address 0x000000000000014e
- .data.DPWM     0x0000000000800040        0x4 build/default/production/adc.o
-                0x0000000000800040                DPWM
+.data.MOTORS    0x0000000000800040       0x10 load address 0x00000000000001a6
+ .data.MOTORS   0x0000000000800040       0x10 build/default/production/adc.o
+                0x0000000000800040                MOTORS
+
+.data.DPWM      0x0000000000800050        0x4 load address 0x00000000000001b6
+ .data.DPWM     0x0000000000800050        0x4 build/default/production/adc.o
+                0x0000000000800050                DPWM

@@ -25,7 +25,7 @@ build/default/production/adc.o.d build/default/production/adc.o: adc.c \
  c:\program\ files\microchip\xc8\v4.00\avr\avr\include\math.h \
  c:\program\ files\microchip\xc8\v4.00\avr\avr\include\util\delay.h \
  c:\program\ files\microchip\xc8\v4.00\avr\avr\include\util\delay_basic.h \
- CLK.h adc.h adcVar.h
+ CLK.h adc.h tc0.h adcVar.h
 
 settings.h:
 
@@ -82,5 +82,7 @@ c:\program\ files\microchip\xc8\v4.00\avr\avr\include\util\delay_basic.h:
 CLK.h:
 
 adc.h:
+
+tc0.h:
 
 adcVar.h:

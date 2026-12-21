@@ -25,6 +25,7 @@ extern "C" {
 #include <util/delay.h> 
 #include "CLK.h"
 #include "adc.h"
+#include "tc0.h"
 
 void GPIO_init();    
 

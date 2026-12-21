@@ -11,12 +11,17 @@
 #ifdef	__cplusplus
 extern "C" {
 #endif
-
-digital_pwm_t DPWM = {
-    .High = 3482, //85% high
-    .Low = 614 //15% low
+    
+motors_t MOTORS = {
+    .TBBBF = {
+        .adc_ch = 6, //PB2
+        .calculate = TMcalc
+    },
+    .VJ293 = {
+        .adc_ch = 1, //PA1
+        .calculate = VWMcalc
+    },
 };
-
 
 #ifdef	__cplusplus
 }

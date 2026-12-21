@@ -1,0 +1,30 @@
+make -f nbproject/Makefile-Config_C.mk SUBPROJECTS= .clean-conf
+make[1]: Entering directory 'C:/Users/Saulius/MPLABXProjects/toyota_chr_battery_motor_controller.X'
+rm -f  -r .ca/build/Config_C/production
+rm -f  -r .ca/dist/Config_C/production
+make[1]: Leaving directory 'C:/Users/Saulius/MPLABXProjects/toyota_chr_battery_motor_controller.X'
+[32mCLEAN SUCCESSFUL (total time: 152ms)[0m
+make -f nbproject/Makefile-Config_C.mk SUBPROJECTS= .build-conf
+make  -f nbproject/Makefile-Config_C.mk .ca/dist/Config_C/production/toyota_chr_battery_motor_controller.X.production.hex
+make[2]: Entering directory 'C:/Users/Saulius/MPLABXProjects/toyota_chr_battery_motor_controller.X'
+"C:\Program Files\Microchip\xc8\v4.00\bin\xc8-cc.exe"  -mcpu=ATtiny102 -c  -x c -D__ATtiny102__   -mdfp="C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8"  -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fshort-enums -fno-common -funsigned-char -funsigned-bitfields -Wall -DXPRJ_Config_C=Config_C    -gdwarf-3 -mno-const-data-in-progmem -mrelax     -MD -MP -MF ".ca/build/Config_C/production/GPIO.o.d" -MT ".ca/build/Config_C/production/GPIO.o.d" -MT .ca/build/Config_C/production/GPIO.o -o .ca/build/Config_C/production/GPIO.o GPIO.c 
+make[2]: Leaving directory 'C:/Users/Saulius/MPLABXProjects/toyota_chr_battery_motor_controller.X'
+make[2]: Entering directory 'C:/Users/Saulius/MPLABXProjects/toyota_chr_battery_motor_controller.X'
+"C:\Program Files\Microchip\xc8\v4.00\bin\xc8-cc.exe"  -mcpu=ATtiny102 -c  -x c -D__ATtiny102__   -mdfp="C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8"  -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fshort-enums -fno-common -funsigned-char -funsigned-bitfields -Wall -DXPRJ_Config_C=Config_C    -gdwarf-3 -mno-const-data-in-progmem -mrelax     -MD -MP -MF ".ca/build/Config_C/production/main.o.d" -MT ".ca/build/Config_C/production/main.o.d" -MT .ca/build/Config_C/production/main.o -o .ca/build/Config_C/production/main.o main.c 
+make[2]: Leaving directory 'C:/Users/Saulius/MPLABXProjects/toyota_chr_battery_motor_controller.X'
+make[2]: Entering directory 'C:/Users/Saulius/MPLABXProjects/toyota_chr_battery_motor_controller.X'
+"C:\Program Files\Microchip\xc8\v4.00\bin\xc8-cc.exe"  -mcpu=ATtiny102 -c  -x c -D__ATtiny102__   -mdfp="C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8"  -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fshort-enums -fno-common -funsigned-char -funsigned-bitfields -Wall -DXPRJ_Config_C=Config_C    -gdwarf-3 -mno-const-data-in-progmem -mrelax     -MD -MP -MF ".ca/build/Config_C/production/CLK.o.d" -MT ".ca/build/Config_C/production/CLK.o.d" -MT .ca/build/Config_C/production/CLK.o -o .ca/build/Config_C/production/CLK.o CLK.c 
+make[2]: Leaving directory 'C:/Users/Saulius/MPLABXProjects/toyota_chr_battery_motor_controller.X'
+make[2]: Entering directory 'C:/Users/Saulius/MPLABXProjects/toyota_chr_battery_motor_controller.X'
+"C:\Program Files\Microchip\xc8\v4.00\bin\xc8-cc.exe"  -mcpu=ATtiny102 -c  -x c -D__ATtiny102__   -mdfp="C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8"  -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fshort-enums -fno-common -funsigned-char -funsigned-bitfields -Wall -DXPRJ_Config_C=Config_C    -gdwarf-3 -mno-const-data-in-progmem -mrelax     -MD -MP -MF ".ca/build/Config_C/production/adc.o.d" -MT ".ca/build/Config_C/production/adc.o.d" -MT .ca/build/Config_C/production/adc.o -o .ca/build/Config_C/production/adc.o adc.c 
+make[2]: Leaving directory 'C:/Users/Saulius/MPLABXProjects/toyota_chr_battery_motor_controller.X'
+make[2]: Entering directory 'C:/Users/Saulius/MPLABXProjects/toyota_chr_battery_motor_controller.X'
+"C:\Program Files\Microchip\xc8\v4.00\bin\xc8-cc.exe"  -mcpu=ATtiny102 -c  -x c -D__ATtiny102__   -mdfp="C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8"  -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fshort-enums -fno-common -funsigned-char -funsigned-bitfields -Wall -DXPRJ_Config_C=Config_C    -gdwarf-3 -mno-const-data-in-progmem -mrelax     -MD -MP -MF ".ca/build/Config_C/production/tc0.o.d" -MT ".ca/build/Config_C/production/tc0.o.d" -MT .ca/build/Config_C/production/tc0.o -o .ca/build/Config_C/production/tc0.o tc0.c 
+make[2]: Leaving directory 'C:/Users/Saulius/MPLABXProjects/toyota_chr_battery_motor_controller.X'
+make[2]: Entering directory 'C:/Users/Saulius/MPLABXProjects/toyota_chr_battery_motor_controller.X'
+"C:\Program Files\Microchip\xc8\v4.00\bin\xc8-cc.exe"  -mcpu=ATtiny102 -Wl,-Map=.ca/dist/Config_C/production/toyota_chr_battery_motor_controller.X.production.map  -DXPRJ_Config_C=Config_C  -Wl,--defsym=__MPLAB_BUILD=1   -mdfp="C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8"  -Wl,--gc-sections -Os -ffunction-sections -fdata-sections -fshort-enums -fno-common -funsigned-char -funsigned-bitfields -Wall -mrelax -gdwarf-3 -mno-const-data-in-progmem      -Wl,--memorysummary,.ca/dist/Config_C/production/memoryfile.xml -o .ca/dist/Config_C/production/toyota_chr_battery_motor_controller.X.production.elf  -o .ca/dist/Config_C/production/toyota_chr_battery_motor_controller.X.production.elf  .ca/build/Config_C/production/GPIO.o .ca/build/Config_C/production/main.o .ca/build/Config_C/production/CLK.o .ca/build/Config_C/production/adc.o .ca/build/Config_C/production/tc0.o      -Wl,--start-group  -Wl,-lm -Wl,--end-group 
+Info: Loading file: c:\program files\microchip\xc8\v4.00\avr\avr\bin\../lib\ldscripts/avrtiny.xn
+
+"C:\Program Files\Microchip\xc8\v4.00\bin"\\avr-objcopy -O ihex ".ca/dist/Config_C/production/toyota_chr_battery_motor_controller.X.production.elf" ".ca/dist/Config_C/production/toyota_chr_battery_motor_controller.X.production.hex"
+make[2]: Leaving directory 'C:/Users/Saulius/MPLABXProjects/toyota_chr_battery_motor_controller.X'
+[32mBUILD SUCCESSFUL (total time: 662ms)[0m
