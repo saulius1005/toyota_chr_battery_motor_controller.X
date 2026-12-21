@@ -22,7 +22,19 @@ typedef struct {
     motor_t VJ293; //Volkswagen J293: Radiator fan control unit
 }motors_t;
 
+typedef enum {
+    SET = 0,
+    COUNTH,
+    COUNTL
+}d_c_states_t;
+
+typedef struct {
+    uint16_t ticks;
+    d_c_states_t state;
+}dummy_counter_t;
+
 extern motors_t MOTORS;
+extern dummy_counter_t DC1;
 
 void ADC_Init();
 void ADC_Read(motor_t *motor);

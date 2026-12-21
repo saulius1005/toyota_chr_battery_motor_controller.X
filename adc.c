@@ -15,26 +15,42 @@ void TMcalc(uint16_t adc_result){
 
 
 void VWMcalc(uint16_t adc_result){   //actual result 83% - 9.7% (instead of teorical 85% and 10%)
-    uint16_t High = 0;
-    uint16_t Low = 0;       
+      
+    static uint16_t High = 0;
+    static uint16_t Low = 0;    
     
-    if(adc_result > 870) //if more than 85% set at this point other if reach top motor will stop. Actually nothing changes after 85%, but it possible change up to 99% and when reach 100% motor will stop!
-        High = 870; //set top as 85%
-    else if (adc_result < 102)
-        High = 102; //set low as 10%
-    else
-        High = adc_result;
-  
-    Low = 1023 - High;  
-    
-    PORTB |= (1<<DDB3); //set high pwm signal
-    for(uint16_t i = 0; i< High; i++){
-        _delay_us(1);
-    }
-    PORTB &=~ (1<<DDB3); //set low pwm signal
-    for(uint16_t i = 0; i< Low; i++){
-        _delay_us(1);
-    }    
+    switch(DC1.state){
+        case SET:
+            if(adc_result > 870) //if more than 85% set at this point other if reach top motor will stop. Actually nothing changes after 85%, but it possible change up to 99% and when reach 100% motor will stop!
+                High = 870; //set top as 85%
+            else if (adc_result < 102)
+                High = 102; //set low as 10%
+            else
+                High = adc_result;
+
+            Low = 1023 - High;
+            PORTB &=~ (1<<DDB3); //set high pwm signal
+            DC1.ticks = 0;
+            DC1.state = COUNTH;
+        break;
+        case COUNTH:           
+            if(DC1.ticks == High){ //
+                PORTB |= (1<<DDB3); //set low pwm signal
+                DC1.ticks = 0;
+                DC1.state = COUNTL;
+            }
+            else
+                DC1.ticks++;
+        break;
+        case COUNTL:           
+            if(DC1.ticks == Low){
+                DC1.ticks = 0;
+                DC1.state = SET;
+            }
+            else
+                DC1.ticks++;            
+        break;
+    }  
 }
 
 

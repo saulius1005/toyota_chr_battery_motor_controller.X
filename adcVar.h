@@ -23,6 +23,11 @@ motors_t MOTORS = {
     },
 };
 
+dummy_counter_t DC1 = {
+    SET,
+    0
+};
+
 #ifdef	__cplusplus
 }
 #endif
