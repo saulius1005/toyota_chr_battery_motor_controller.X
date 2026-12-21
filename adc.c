@@ -29,13 +29,13 @@ void VWMcalc(uint16_t adc_result){   //actual result 83% - 9.7% (instead of teor
                 High = adc_result;
 
             Low = 1023 - High;
-            PORTB &=~ (1<<DDB3); //set high pwm signal
+            PORTB |= (1<<DDB3); //set high pwm signal
             DC1.ticks = 0;
             DC1.state = COUNTH;
         break;
         case COUNTH:           
             if(DC1.ticks == High){ //
-                PORTB |= (1<<DDB3); //set low pwm signal
+                PORTB &= ~(1<<DDB3); //set low pwm signal
                 DC1.ticks = 0;
                 DC1.state = COUNTL;
             }

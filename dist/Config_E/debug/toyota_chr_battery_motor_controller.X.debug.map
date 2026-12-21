@@ -7,15 +7,15 @@ c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../av
 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrtiny\libgcc.a(_exit.o)
                               c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libc.a(_Exit.o) (_exit)
 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/avrtiny\libgcc.a(_copy_data.o)
-                              C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o (__do_copy_data)
+                              C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o (__do_copy_data)
 
 Discarded input sections
 
  .data          0x0000000000000000        0x0 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8/avr/lib/avrtiny/crtattiny102.o
  .bss           0x0000000000000000        0x0 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8/avr/lib/avrtiny/crtattiny102.o
- .text          0x0000000000000000        0x0 C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
- .data          0x0000000000000000        0x0 C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
- .bss           0x0000000000000000        0x0 C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+ .text          0x0000000000000000        0x0 C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
+ .data          0x0000000000000000        0x0 C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
+ .bss           0x0000000000000000        0x0 C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
  .text          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libc.a(exit.o)
  .data          0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libc.a(exit.o)
  .bss           0x0000000000000000        0x0 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libc.a(exit.o)
@@ -78,7 +78,7 @@ Linker script and memory map
 LOAD C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8/avr/lib/avrtiny/crtattiny102.o
                 0x0000000000000001                __MPLAB_BUILD = 0x1
 LOAD build/Config_E/debug/GPIO.o
-LOAD C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+LOAD C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
 LOAD build/Config_E/debug/main.o
 LOAD build/Config_E/debug/CLK.o
 LOAD build/Config_E/debug/adc.o
@@ -334,7 +334,7 @@ END GROUP
 
 .comment        0x0000000000000000       0x2f
  *(.comment)
- .comment       0x0000000000000000       0x30 C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+ .comment       0x0000000000000000       0x30 C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
  .comment       0x0000000000000000       0x2f c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libc.a(exit.o)
                                          0x30 (size before relaxing)
  .comment       0x000000000000002f       0x30 c:/program files/microchip/xc8/v4.00/avr/bin/../lib/gcc/avr/5.4.0/../../../../avr/lib/avrtiny\libc.a(_Exit.o)
@@ -373,7 +373,7 @@ END GROUP
 .debug_aranges  0x0000000000000000       0x38
  *(.debug_aranges)
  .debug_aranges
-                0x0000000000000000       0x38 C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+                0x0000000000000000       0x38 C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
 
 .debug_pubnames
  *(.debug_pubnames)
@@ -381,30 +381,30 @@ END GROUP
 .debug_info     0x0000000000000000      0xa96
  *(.debug_info .gnu.linkonce.wi.*)
  .debug_info    0x0000000000000000      0x401 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8/avr/lib/avrtiny/crtattiny102.o
- .debug_info    0x0000000000000401      0x695 C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+ .debug_info    0x0000000000000401      0x695 C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
 
 .debug_abbrev   0x0000000000000000      0x5a0
  *(.debug_abbrev)
  .debug_abbrev  0x0000000000000000      0x3c7 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8/avr/lib/avrtiny/crtattiny102.o
- .debug_abbrev  0x00000000000003c7      0x1d9 C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+ .debug_abbrev  0x00000000000003c7      0x1d9 C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
 
 .debug_line     0x0000000000000000      0x2da
  *(.debug_line .debug_line.* .debug_line_end)
  .debug_line    0x0000000000000000       0xf8 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8/avr/lib/avrtiny/crtattiny102.o
- .debug_line    0x00000000000000f8      0x1e2 C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+ .debug_line    0x00000000000000f8      0x1e2 C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
 
 .debug_frame    0x0000000000000000       0x54
  *(.debug_frame)
- .debug_frame   0x0000000000000000       0x54 C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+ .debug_frame   0x0000000000000000       0x54 C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
 
 .debug_str      0x0000000000000000      0x171
  *(.debug_str)
  .debug_str     0x0000000000000000      0x166 C:/Program Files/Microchip/MPLABX/v6.35/packs/Microchip/ATtiny_DFP/3.4.278/xc8/avr/lib/avrtiny/crtattiny102.o
- .debug_str     0x0000000000000166        0xb C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+ .debug_str     0x0000000000000166        0xb C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
 
 .debug_loc      0x0000000000000000       0xc0
  *(.debug_loc)
- .debug_loc     0x0000000000000000       0xc0 C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+ .debug_loc     0x0000000000000000       0xc0 C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
 
 .debug_macinfo
  *(.debug_macinfo)
@@ -426,7 +426,7 @@ END GROUP
 
 .debug_ranges   0x0000000000000000       0x28
  *(.debug_ranges)
- .debug_ranges  0x0000000000000000       0x28 C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+ .debug_ranges  0x0000000000000000       0x28 C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
 
 .debug_macro
  *(.debug_macro)
@@ -460,18 +460,18 @@ LOAD data_init
 
 .text.ADC_Read  0x000000000000007a       0x30
  .text.ADC_Read
-                0x000000000000007a       0x30 C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+                0x000000000000007a       0x30 C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
 
 .text.VWMcalc   0x00000000000000aa       0x84
- .text.VWMcalc  0x00000000000000aa       0x84 C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+ .text.VWMcalc  0x00000000000000aa       0x84 C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
 
 .text.TMcalc    0x000000000000012e       0x1e
- .text.TMcalc   0x000000000000012e       0x1e C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+ .text.TMcalc   0x000000000000012e       0x1e C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
 
 .text.startup.main
                 0x000000000000014c       0x2c
  .text.startup.main
-                0x000000000000014c       0x2c C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+                0x000000000000014c       0x2c C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
                 0x000000000000014c                main
 
 .text.__dummy_fini
@@ -501,14 +501,14 @@ LOAD data_init
                 0x0000000000000192                _Exit
 
 .data.MOTORS    0x0000000000800040        0x6 load address 0x0000000000000194
- .data.MOTORS   0x0000000000800040        0x6 C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+ .data.MOTORS   0x0000000000800040        0x6 C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
 
-.bss.Low.2484   0x0000000000800046        0x2
- .bss.Low.2484  0x0000000000800046        0x2 C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+.bss.Low.2454   0x0000000000800046        0x2
+ .bss.Low.2454  0x0000000000800046        0x2 C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
 
-.bss.High.2483  0x0000000000800048        0x2
- .bss.High.2483
-                0x0000000000800048        0x2 C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+.bss.High.2453  0x0000000000800048        0x2
+ .bss.High.2453
+                0x0000000000800048        0x2 C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o
 
 .bss.DC1        0x000000000080004a        0x3
- .bss.DC1       0x000000000080004a        0x3 C:\Users\Saulius\AppData\Local\Temp\ccqyNlVc.ltrans0.ltrans.o
+ .bss.DC1       0x000000000080004a        0x3 C:\Users\Saulius\AppData\Local\Temp\cctqlv5Q.ltrans0.ltrans.o

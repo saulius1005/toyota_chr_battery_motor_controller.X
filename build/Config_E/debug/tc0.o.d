@@ -21,10 +21,8 @@ build/Config_E/debug/tc0.o.d build/Config_E/debug/tc0.o: tc0.c settings.h \
  c:\program\ files\microchip\xc8\v4.00\avr\lib\gcc\avr\5.4.0\include\stdarg.h \
  c:\program\ files\microchip\xc8\v4.00\avr\avr\include\string.h \
  c:\program\ files\microchip\xc8\v4.00\avr\avr\include\stdlib.h \
- c:\program\ files\microchip\xc8\v4.00\avr\avr\include\math.h \
- c:\program\ files\microchip\xc8\v4.00\avr\avr\include\util\delay.h \
- c:\program\ files\microchip\xc8\v4.00\avr\avr\include\util\delay_basic.h \
- CLK.h adc.h tc0.h
+ c:\program\ files\microchip\xc8\v4.00\avr\avr\include\math.h CLK.h adc.h \
+ tc0.h
 
 settings.h:
 
@@ -73,10 +71,6 @@ c:\program\ files\microchip\xc8\v4.00\avr\avr\include\string.h:
 c:\program\ files\microchip\xc8\v4.00\avr\avr\include\stdlib.h:
 
 c:\program\ files\microchip\xc8\v4.00\avr\avr\include\math.h:
-
-c:\program\ files\microchip\xc8\v4.00\avr\avr\include\util\delay.h:
-
-c:\program\ files\microchip\xc8\v4.00\avr\avr\include\util\delay_basic.h:
 
 CLK.h:
 

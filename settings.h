@@ -22,7 +22,6 @@ extern "C" {
 #include <string.h>
 #include <stdlib.h>
 #include <math.h>
-#include <util/delay.h> 
 #include "CLK.h"
 #include "adc.h"
 #include "tc0.h"
