@@ -4,13 +4,23 @@ This project demonstrates PWM signal generation and speed control for two differ
 
 The hardware is based on:
 - ATtiny102 microcontroller
-- LM7805 voltage regulator
-- BC548 NPN transistor
+- LM7805 voltage regulator (or similar)
+- BC548 NPN transistor (or similar)
 - Two potentiometers for motor speed adjustment
+
+<img width="640" height="480" alt="vwtj" src="https://github.com/user-attachments/assets/34071ebd-1d6b-4225-b49c-463cadaf0d52" />
+
 
 The module supports two types of motors:
 1. Toyota C-HR 2019 hybrid battery cooling fan (brushless DC motor).
-2. VW Golf V radiator cooling fan assembly (brushed DC motor).
+
+<img width="50%" height="50%" alt="Ekrano kopija 2026-12-24 172215" src="https://github.com/user-attachments/assets/96bca148-e9d9-4227-8dbf-40a1e207a002" />
+
+   
+3. VW Golf V radiator cooling fan assembly (brushed DC motor).
+
+   <img width="50%" height="50%" alt="Ekrano kopija 2026-12-24 172400" src="https://github.com/user-attachments/assets/34b87bd4-30c3-425f-b14a-1a8f667ad5d7" />
+
 
 ---
 
